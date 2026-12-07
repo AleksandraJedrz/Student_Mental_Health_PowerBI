@@ -23,9 +23,7 @@ My primary responsibilities in this project included:
 * **Academic Performance (CGPA) Correlation:** Students with lower CGPA ranges (e.g., `2.50 - 2.99` and `3.00 - 3.49`) show significantly higher rates of reported depression compared to high-achieving students (`3.50 - 4.00`).
 * **Course & Gender Breakdown:** Anxiety levels peak among students in specific technical and specialized courses (such as *BIT* at 80.0%), while gender distribution shows slightly higher overall depression rates among female students (38.7%).
 
----
-
-## 🛠️ Tech Stack & Skills
+## Tech Stack & Skills
 * **BI & Visualization:** Power BI (DAX, Interactive Slicers, KPI Cards)
 * **ETL & Data Prep:** Power Query
 * **Data Modeling:** Dimensional Modeling, Snowflake Schema, Fact & Dimension Tables
